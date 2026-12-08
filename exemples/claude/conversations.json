@@ -1,0 +1,23 @@
+[
+  {
+    "uuid": "c1111111-0000-0000-0000-000000000001",
+    "name": "Plan de randonnée en Gaspésie",
+    "created_at": "2026-06-02T14:03:00.000Z",
+    "updated_at": "2026-06-02T14:20:00.000Z",
+    "chat_messages": [
+      {"uuid": "m1", "sender": "human", "created_at": "2026-06-02T14:03:00.000Z", "text": "Je prépare une randonnée de 4 jours en Gaspésie en août avec ma sœur Camille. On aime les sentiers peu fréquentés."},
+      {"uuid": "m2", "sender": "assistant", "created_at": "2026-06-02T14:04:00.000Z", "text": "Le Parc national de la Gaspésie offre le sentier du mont Albert. Pensez à réserver les refuges."},
+      {"uuid": "m3", "sender": "human", "created_at": "2026-06-02T14:10:00.000Z", "text": "Parfait, on prend le mont Albert. Je suis végétarien, donc je cherche des repas déshydratés sans viande."}
+    ]
+  },
+  {
+    "uuid": "c1111111-0000-0000-0000-000000000002",
+    "name": "Bonjour",
+    "created_at": "2026-06-03T09:00:00.000Z",
+    "updated_at": "2026-06-03T09:00:30.000Z",
+    "chat_messages": [
+      {"uuid": "m4", "sender": "human", "created_at": "2026-06-03T09:00:00.000Z", "text": "Salut !"},
+      {"uuid": "m5", "sender": "assistant", "created_at": "2026-06-03T09:00:30.000Z", "text": "Bonjour ! Comment puis-je vous aider ?"}
+    ]
+  }
+]
